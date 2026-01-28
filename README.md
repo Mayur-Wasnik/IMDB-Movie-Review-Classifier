@@ -63,8 +63,6 @@ The model evaluation includes:
 ## Usage
 Open and run `imdb_movie_classifier.ipynb` in Jupyter Notebook to execute the full pipeline.
 
-## Author
-Created for IMDB Movie Reviews sentiment analysis task.
 
 ## Project Insights
 This project demonstrates effective sentiment analysis through proper text preprocessing and TF-IDF feature extraction. The Multinomial Naive Bayes classifier provides a robust baseline for binary classification tasks. The combination of lemmatization and stopword removal significantly improves model performance by focusing on meaningful content words, making this approach valuable for production sentiment analysis systems.
